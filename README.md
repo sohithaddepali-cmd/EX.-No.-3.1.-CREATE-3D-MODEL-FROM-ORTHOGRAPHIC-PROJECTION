@@ -23,19 +23,9 @@ To create a 3D model from given orthographic projection.
 9. Convert the final model into a drawing sheet using ISO standard.
 10. Save the completed 3D model.
 
-![image](https://user-images.githubusercontent.com/113594316/198551199-8d9b7f6c-6ea7-4d59-8e8c-173f2b5e088f.png)
+<img width="898" height="527" alt="image" src="https://github.com/user-attachments/assets/352d3692-f6f6-4b6a-8886-34cb22b020d5" />
 
-
-![image](https://user-images.githubusercontent.com/113594316/198551220-c7aa6694-4427-48e2-9d91-cd7e9615d651.png)
-
-![image](https://user-images.githubusercontent.com/113594316/198551270-45875855-43a7-4471-af35-bd10cd9dd153.png)
-
-![image](https://user-images.githubusercontent.com/113594316/198551309-8d7ac6c8-6740-479f-8186-195c89823fda.png)
-
-
-![image](https://user-images.githubusercontent.com/113594316/198551340-fe1f3b48-df79-44ef-a4ae-ff1cd22503ea.png)
-
-![image](https://user-images.githubusercontent.com/113594316/198551370-54509915-ec69-4862-9c17-156d61a83b11.png)
+<img width="1080" height="562" alt="image" src="https://github.com/user-attachments/assets/f6335e7a-7309-4511-967b-1154d60d65d3" />
 
 ## INPUT:
 ![image](https://user-images.githubusercontent.com/113594316/198551872-276f8b80-bea8-4d4a-b2e8-bfdcd1e9d3cc.png)
